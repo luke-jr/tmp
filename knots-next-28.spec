@@ -778,6 +778,12 @@ NM	32187 zmq_devirtual_destructor-0.12
 	k453  2rdzy/fix-muhash-self-division					last=03ecebfff8f
 	(CHECK-LAST)	last=b388f9bd0d2 origin-pull/36286/head
 		# Backport of #36286, plus a pragma silencing clang's self-assign warning in the test
+	k500  2rdzy/backport-35975-malleated-metadata-sync		last=f4c9881d3d5
+	(CHECK-LAST)	last=2c6047df874 origin-pull/35975/head
+		# Backport of #35975, without the CTransaction::Equals change, keeping the metadata in 29.x's mapValue and writing it with WriteTx
+	k505  2rdzy/wallet-malleations-replaced-on-load			last=944632145ad
+	k523  fix_torcontrol_dc_handlers						last=5e269a5fe08
+	k524  qt_ipc_cleanup									last=996c8b431cd
 	Needs work: k494  2rdzy/backport-34931-utxo-abort-on-error			last=baf67908a4c
 	(CHECK-LAST)	last=75f64e50c67 origin-pull/34931/head
 		# Backport of #34931, adding util::Expected and without the coin Assert from #34207
