@@ -681,6 +681,12 @@ TM	36218 privkeyio/darwin_no_pipe2-29			3428b70f76c	last=9c7748315d3
 	k453  privkeyio/fix-muhash-self-division-29.5			last=03ecebfff8f 2rdzy/fix-muhash-self-division
 	(CHECK-LAST)	last=b388f9bd0d2 origin-pull/36286/head
 		# Backport of #36286, plus a pragma silencing clang's self-assign warning in the test
+	k500  2rdzy/backport-35975-malleated-metadata-sync		last=f4c9881d3d5
+	(CHECK-LAST)	last=2c6047df874 origin-pull/35975/head
+		# Backport of #35975, without the CTransaction::Equals change, keeping the metadata in 29.x's mapValue and writing it with WriteTx
+	k505  2rdzy/wallet-malleations-replaced-on-load			last=944632145ad
+	k523  fix_torcontrol_dc_handlers						last=5e269a5fe08
+	k524  qt_ipc_cleanup									last=996c8b431cd
 	# Needs work: k494  2rdzy/backport-34931-utxo-abort-on-error			last=baf67908a4c
 	#(CHECK-LAST)	last=75f64e50c67 origin-pull/34931/head
 		# Backport of #34931, adding util::Expected and without the coin Assert from #34207
